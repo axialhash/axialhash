@@ -23,7 +23,7 @@ is whatever the machine needs next.
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="middle">
       <a href="https://harar.dev">
         <img src="https://harar.dev/og.png" alt="Harar" width="100%">
       </a>
@@ -31,15 +31,17 @@ is whatever the machine needs next.
     <td width="50%">
       <a href="https://harar.dev"><strong>Harar</strong></a><br>
       Harari language digitization — animated Jugol wall, Ge'ez/Arabic script, interactive heritage preservation.<br><br>
-      <code>Next.js</code> <code>Cultural Heritage</code><br><br>
+      <code>Next.js</code> <code>Heritage</code><br><br>
       <a href="https://harar.dev">harar.dev →</a>
     </td>
   </tr>
   <tr><td colspan="2" height="1px" style="background: #1A1A1A;"></td></tr>
   <tr>
-    <td width="50%" style="text-align: center; padding: 2rem;">
-      <div style="font-family: monospace; font-size: 2rem; color: #2563EB;">corpus.harar.dev</div>
-      <div style="font-family: monospace; font-size: 0.8rem; color: #8B92A0;">the text archive</div>
+    <td width="50%">
+      <div align="center">
+        <h3><code>corpus.harar.dev</code></h3>
+        <sub>the text archive</sub>
+      </div>
     </td>
     <td width="50%">
       <a href="https://github.com/axialhash/harar-corpus"><strong>Harar Corpus</strong></a><br><br>
@@ -50,9 +52,11 @@ is whatever the machine needs next.
   </tr>
   <tr><td colspan="2" height="1px" style="background: #1A1A1A;"></td></tr>
   <tr>
-    <td width="50%" style="text-align: center; padding: 2rem;">
-      <div style="font-family: monospace; font-size: 2rem; color: #2563EB;">*.yourdomain.com</div>
-      <div style="font-family: monospace; font-size: 0.8rem; color: #8B92A0;">subdomain provisioning</div>
+    <td width="50%">
+      <div align="center">
+        <h3><code>*.yourdomain.com</code></h3>
+        <sub>subdomain provisioning</sub>
+      </div>
     </td>
     <td width="50%">
       <a href="https://github.com/axialhash/subzone"><strong>Subzone</strong></a> <code>Open Source</code><br><br>
@@ -63,9 +67,11 @@ is whatever the machine needs next.
   </tr>
   <tr><td colspan="2" height="1px" style="background: #1A1A1A;"></td></tr>
   <tr>
-    <td width="50%" style="text-align: center; padding: 2rem;">
-      <div style="font-family: monospace; font-size: 2rem; color: #B87333;">*.harar.dev</div>
-      <div style="font-family: monospace; font-size: 0.8rem; color: #8B92A0;">community subdomains</div>
+    <td width="50%">
+      <div align="center">
+        <h3><code>*.harar.dev</code></h3>
+        <sub>community subdomains</sub>
+      </div>
     </td>
     <td width="50%">
       <a href="https://github.com/axialhash/domains-harar"><strong>Domains Harar</strong></a><br><br>
