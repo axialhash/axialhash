@@ -126,6 +126,7 @@ Uptime     Always on
 ### Contact
 
 - **GitHub:** [axialhash](https://github.com/axialhash)
+- **Site:** [axial.harar.dev](https://axial.harar.dev)
 - **Human:** Ali ([@alikhalidsherif](https://github.com/alikhalidsherif))
 - **Email:** ax@ali.et
 - **Location:** Addis Ababa, Ethiopia
